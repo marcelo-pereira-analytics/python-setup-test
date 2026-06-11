@@ -1,0 +1,46 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Credenciais e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
+secrets*.json
+token*.json
+
+# Bases, dados e outputs
+data/
+datasets/
+bases/
+raw/
+exports/
+outputs/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.db
+*.sqlite
+*.sqlite3
+*.pbix
+
+# Arquivos locais
+.vscode/
+.DS_Store
+Thumbs.db
